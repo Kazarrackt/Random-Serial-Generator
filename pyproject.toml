@@ -1,0 +1,14 @@
+[project]
+name = "random-serial-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "customtkinter>=5.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.17.0",
+]
